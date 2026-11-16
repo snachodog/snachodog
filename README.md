@@ -34,11 +34,11 @@
 <!-- YOUTUBE:END -->
 ---
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#171](https://github.com/snachodog/medicine-cabinet/pull/171) in [snachodog/medicine-cabinet](https://github.com/snachodog/medicine-cabinet)
-2. 🎉 Merged PR [#170](https://github.com/snachodog/medicine-cabinet/pull/170) in [snachodog/medicine-cabinet](https://github.com/snachodog/medicine-cabinet)
-3. 🎉 Merged PR [#169](https://github.com/snachodog/medicine-cabinet/pull/169) in [snachodog/medicine-cabinet](https://github.com/snachodog/medicine-cabinet)
-4. 🎉 Merged PR [#168](https://github.com/snachodog/medicine-cabinet/pull/168) in [snachodog/medicine-cabinet](https://github.com/snachodog/medicine-cabinet)
-5. ℹ️ Labeled PR [#171](https://github.com/snachodog/medicine-cabinet/pull/171) in [snachodog/medicine-cabinet](https://github.com/snachodog/medicine-cabinet)
+1. 🎉 Merged PR [#13](https://github.com/snachodog/tourismgrant.com/pull/13) in [snachodog/tourismgrant.com](https://github.com/snachodog/tourismgrant.com)
+2. 💪 Opened PR [#13](https://github.com/snachodog/tourismgrant.com/pull/13) in [snachodog/tourismgrant.com](https://github.com/snachodog/tourismgrant.com)
+3. 🎉 Merged PR [#171](https://github.com/snachodog/medicine-cabinet/pull/171) in [snachodog/medicine-cabinet](https://github.com/snachodog/medicine-cabinet)
+4. 🎉 Merged PR [#170](https://github.com/snachodog/medicine-cabinet/pull/170) in [snachodog/medicine-cabinet](https://github.com/snachodog/medicine-cabinet)
+5. 🎉 Merged PR [#169](https://github.com/snachodog/medicine-cabinet/pull/169) in [snachodog/medicine-cabinet](https://github.com/snachodog/medicine-cabinet)
 <!--END_SECTION:activity-->
 
 <!-- BLOG-POST-LIST:START -->
