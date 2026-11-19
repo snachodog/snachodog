@@ -34,11 +34,11 @@
 <!-- YOUTUBE:END -->
 ---
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#13](https://github.com/snachodog/tourismgrant.com/pull/13) in [snachodog/tourismgrant.com](https://github.com/snachodog/tourismgrant.com)
-2. 💪 Opened PR [#13](https://github.com/snachodog/tourismgrant.com/pull/13) in [snachodog/tourismgrant.com](https://github.com/snachodog/tourismgrant.com)
-3. 🎉 Merged PR [#171](https://github.com/snachodog/medicine-cabinet/pull/171) in [snachodog/medicine-cabinet](https://github.com/snachodog/medicine-cabinet)
-4. 🎉 Merged PR [#170](https://github.com/snachodog/medicine-cabinet/pull/170) in [snachodog/medicine-cabinet](https://github.com/snachodog/medicine-cabinet)
-5. 🎉 Merged PR [#169](https://github.com/snachodog/medicine-cabinet/pull/169) in [snachodog/medicine-cabinet](https://github.com/snachodog/medicine-cabinet)
+1. 🗣 Commented on [#280](https://github.com/ersinkoc/phonebox/pull/280#issuecomment-7019929832) in [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
+2. 💪 Opened PR [#280](https://github.com/ersinkoc/phonebox/pull/280) in [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
+3. 💪 Opened PR [#279](https://github.com/ersinkoc/phonebox/pull/279) in [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
+4. ❗ Opened issue [#278](https://github.com/ersinkoc/phonebox/issues/278) in [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
+5. 🎉 Merged PR [#13](https://github.com/snachodog/tourismgrant.com/pull/13) in [snachodog/tourismgrant.com](https://github.com/snachodog/tourismgrant.com)
 <!--END_SECTION:activity-->
 
 <!-- BLOG-POST-LIST:START -->
