@@ -34,11 +34,11 @@
 <!-- YOUTUBE:END -->
 ---
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#279](https://github.com/ersinkoc/phonebox/pull/279) in [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
-2. 🗣 Commented on [#280](https://github.com/ersinkoc/phonebox/pull/280#issuecomment-7019929832) in [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
-3. 💪 Opened PR [#280](https://github.com/ersinkoc/phonebox/pull/280) in [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
-4. 💪 Opened PR [#279](https://github.com/ersinkoc/phonebox/pull/279) in [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
-5. ❗ Opened issue [#278](https://github.com/ersinkoc/phonebox/issues/278) in [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
+1. 🎉 Merged PR [#280](https://github.com/ersinkoc/phonebox/pull/280) in [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
+2. 🗣 Commented on [#280](https://github.com/ersinkoc/phonebox/pull/280#issuecomment-7045674763) in [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
+3. 🎉 Merged PR [#279](https://github.com/ersinkoc/phonebox/pull/279) in [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
+4. 🗣 Commented on [#280](https://github.com/ersinkoc/phonebox/pull/280#issuecomment-7019929832) in [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
+5. 💪 Opened PR [#280](https://github.com/ersinkoc/phonebox/pull/280) in [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
 <!--END_SECTION:activity-->
 
 <!-- BLOG-POST-LIST:START -->
