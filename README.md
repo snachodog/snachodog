@@ -34,9 +34,9 @@
 <!-- YOUTUBE:END -->
 ---
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#414](https://github.com/ersinkoc/phonebox/pull/414#issuecomment-7089865299) in [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
-2. 🗣 Commented on [#414](https://github.com/ersinkoc/phonebox/pull/414#issuecomment-7085537357) in [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
-3. 🗣 Commented on [#414](https://github.com/ersinkoc/phonebox/pull/414#issuecomment-7084715882) in [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
+1. ℹ️ Assigned issue [#35](https://github.com/snachodog/check-printing/issues/35) in [snachodog/check-printing](https://github.com/snachodog/check-printing)
+2. ℹ️ Labeled issue [#35](https://github.com/snachodog/check-printing/issues/35) in [snachodog/check-printing](https://github.com/snachodog/check-printing)
+3. ❗ Opened issue [#35](https://github.com/snachodog/check-printing/issues/35) in [snachodog/check-printing](https://github.com/snachodog/check-printing)
 4. 🗣 Commented on [#414](https://github.com/ersinkoc/phonebox/pull/414#issuecomment-7083941506) in [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
 5. 💪 Opened PR [#414](https://github.com/ersinkoc/phonebox/pull/414) in [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
 <!--END_SECTION:activity-->
