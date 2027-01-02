@@ -42,6 +42,8 @@
 <!--END_SECTION:activity-->
 
 <!-- BLOG-POST-LIST:START -->
+- [Save the Date: District 37 Convention in Choteau, April 16-18, 2027](https://www.montanalions.org/2027/01/01/save-the-date-district-37-convention-in-choteau-april-16-18-2027/)
+- [District dues invoices are on the way: please pay only once](https://www.montanalions.org/2027/01/01/district-dues-invoices-are-on-the-way-please-pay-only-once/)
 - [From District Treasurer Steve Dogiakos](https://www.montanalions.org/2026/12/01/club-treasurers-file-your-irs-990-n-e-postcard/)
 - [Marketing &amp; Membership – December 2026](https://www.montanalions.org/2026/12/01/marketing-membership-december-2026/)
 - [¿Qué es un paleontólogo? Qué hace y cómo llegar a serlo](https://tmdinosaurcenter.org/que-es-un-paleontologo/)
@@ -52,8 +54,6 @@
 - [Heads Up Treasurers &lpar;and Presidents&rpar;](https://www.montanalions.org/2026/08/14/heads-up-treasurers-and-presidents/)
 - [Club Treasurers: Semiannual Dues Invoices Are Ready for Payment](https://www.montanalions.org/2026/08/01/club-treasurers-semiannual-dues-invoices-are-ready-for-payment/)
 - [Club Treasurer Financial Checklist for July](https://www.montanalions.org/2026/07/01/club-treasurer-financial-checklist-for-july/)
-- [Closing the Books, Opening the Summer: A Treasurer’s Year-End Message](https://www.montanalions.org/2026/06/01/closing-the-books-opening-the-summer-a-treasurers-year-end-message/)
-- [Don’t Just Take My Word for It: Read Item 2 in the Official Convention Call](https://www.montanalions.org/2026/05/14/lci-dues-increase-review-item-2-convention-call/)
 - [Planning the Ultimate Montana Road Trip: Yellowstone to Glacier via Choteau](https://tmdinosaurcenter.org/planning-the-ultimate-montana-road-trip-yellowstone-to-glacier-via-choteau/)
 - [🎄 2025 Choteau Chamber Christmas Stroll 🎄](https://choteauchamber.com/%f0%9f%8e%84-2025-choteau-chamber-christmas-stroll-%f0%9f%8e%84/)
 - [Staff Picks: What We’re Reading this Summer – Sci-Fi &amp; Fantasy](https://tmdinosaurcenter.org/staff-books-picks-2025/)
